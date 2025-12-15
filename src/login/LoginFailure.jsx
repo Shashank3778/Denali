@@ -72,9 +72,7 @@ const LoginFailureMessage = (props) => {
         <p>
           <FormattedMessage
             id="login.inactive.user.error"
-            defaultMessage="In order to sign in, you need to activate your account.{lineBreak}
-            {lineBreak}We just sent an activation link to {email}. If you do not receive an email,
-            check your spam folders or {supportLink}."
+            defaultMessage="Your account is pending administrator approval. Please try again once your account has been activated. {supportLink}."
             values={{
               lineBreak: <br />,
               email: <strong className="data-hj-suppress">{context.email}</strong>,
